@@ -2,9 +2,8 @@
 
 ### AI-Driven Smart Bus Allocation and Fleet Management System Using Crowd Density Analysis and Operational Scheduling Constraints
 
-<p align="center">
-  <img src="assets/dashboard.png" alt="TransitFlow Dashboard" width="900"/>
-</p>
+<img width="1917" height="866" alt="Screenshot 2026-11-26 103044" src="https://github.com/user-attachments/assets/7963968b-7998-42df-92e6-27fd77cc28ce" />
+
 
 ---
 
